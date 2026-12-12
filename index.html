@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="MemoryGame.css">
+</head>
+<body>
+    <h1 style="color: white;">Memory Game</h1>
+    <h3 id="highScore" style="color: #ffd700; margin-top: -10px;">High Score: 0</h3>
+
+
+    <button id="howTo">How to play</button>
+    <button id="startBtn">Start Game</button>
+
+    <div class="howTo" style="color: black; background-color: white;">
+        <h3 style="margin-top: 0;">How to Play</h3>
+        <ol style="padding-left: 20px; line-height: 1.6;">
+            <li>Hit <b>Start Game</b>.</li>
+            <li>Watch which color lights up.</li>
+            <li>Tap the colors in the <b>same order</b> from the start.</li>
+            <li>Every level adds <b>one more color</b> to remember.</li>
+            <li>Tap the wrong color and it's Game Over!</li>
+        </ol>
+        <p style="background: #f0f4ff; padding: 10px; border-radius: 6px; font-size: 0.9rem;">
+            <b>Quick Example:</b><br>
+            • <b>Level 1:</b> Red lights up → Tap <b>Red</b><br>
+            • <b>Level 2:</b> Yellow lights up → Tap <b>Red, Yellow</b><br>
+            • <b>Level 3:</b> Blue lights up → Tap <b>Red, Yellow, Blue</b>
+        </p>
+        <h3 style="color: green; text-align: center; margin-bottom: 0;">Good Luck!</h3>
+    </div>
+
+
+    <h2 style="color: white;">Click Start Game to begin!</h2>
+    <div class="btn-container">
+        <div class="line-one">
+            <div class="btn red" type="button" id="red">1</div>
+            <div class="btn yellow" type="button" id="yellow">2</div>
+        </div>
+        <div class="line-two">
+            <div class="btn green" type="button" id="green">3</div>
+            <div class="btn blue" type="button" id="blue">4</div>
+        </div>
+    </div>
+    
+
+
+    <script src="MemoryGame.js"></script>
+</body>
+</html>

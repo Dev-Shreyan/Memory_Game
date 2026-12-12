@@ -2,19 +2,17 @@ let body = document.querySelector('body');
 
 let howToBtn = document.querySelector("#howTo");
 let howToBox = document.querySelector(".howTo");
+let closeHowToBtn = document.querySelector("#closeHowTo");
 let startBtn = document.querySelector("#startBtn");
 
 howToBtn.addEventListener("click", function () {
-    howToBox.classList.toggle("show");
-    
-    // Removes focus from the button so Enter/Space won't click it again
+    howToBox.classList.add("show");
     this.blur();
+});
 
-    if (howToBox.classList.contains("show")) {
-        howToBtn.innerText = "Close instructions";
-    } else {
-        howToBtn.innerText = "How to play";
-    }
+closeHowToBtn.addEventListener("click", function () {
+    howToBox.classList.remove("show");
+    this.blur();
 });
 
 let gameSeq = [];
@@ -112,5 +110,5 @@ function reset() {
     gameSeq = [];
     userSeq = [];
     level = 0;
-    startBtn.style.display = "inline-block"; // Bring back Start button on Game Over
+    startBtn.style.display = "inline-block";
 }

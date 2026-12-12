@@ -99,6 +99,34 @@ body {
     left: 20px;
 }
 
+#closeHowTo {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+#closeHowTo:hover {
+    background-color: #d93636;
+}
+
+footer {
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.95rem;
+}
+
 @media (max-width: 600px) {
     h1 {
         font-size: 1.8rem;
